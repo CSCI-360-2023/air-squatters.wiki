@@ -6,6 +6,10 @@ The College of Charleston wants a ticketing system which can be used to organize
 
 ## Use Case Specification
 
+### 1. Ticket Purchase
+
+
+
 | Syntax     | Description |
 | -----------| ----------- |
 | Header     | Title       |
