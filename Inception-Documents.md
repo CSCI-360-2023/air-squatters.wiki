@@ -24,5 +24,3 @@
     - Update seat map
 
 [UML Diagram](https://lucid.app/lucidchart/e0b127de-577b-431a-9e87-1a4cf4bf5762/edit?invitationId=inv_0db28f42-7694-4cab-ad8f-59b65a0755ab)
-
-<div style="width: 640px; height: 480px; margin: 10px; position: relative;"><iframe allowfullscreen frameborder="0" style="width:640px; height:480px" src="https://lucid.app/documents/embedded/e0b127de-577b-431a-9e87-1a4cf4bf5762" id="lIqu8~gi5Kl4"></iframe></div>
