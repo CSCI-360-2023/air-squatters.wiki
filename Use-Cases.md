@@ -6,11 +6,12 @@ The College of Charleston wants a ticketing system which can be used to organize
 
 ## Use Case Specification
 
-### 1. Ticket Purchase
-
-
-
-| Syntax     | Description |
-| -----------| ----------- |
-| Header     | Title       |
-| Paragraph  | Text        |
+| Use Case Section           | Comment                                                                                                                                 |
+| -------------------------- | ---------------------------                                                                                                             |
+| Use Case Name              | Purchase Ticket                                                                                                                         |
+| Scope                      | Secure Ticketing System                                                                                                                 |
+| Level                      | User Goal                                                                                                                               |
+| Primary Actor              | User                                                                                                                                    |
+| Stakeholders and Interests | User: Wants to purchase ticket(s) <br> Payment Processor: Wants Money                                                     |
+| Preconditions              | User has logged in, and the requested number of tickets is available                                                      |
+| Success Guarantee          | The requested number of tickets is purchased (specific seat, if we get there). Inventory is updated. Payment is processed. |                     
