@@ -12,6 +12,7 @@ The College of Charleston wants a ticketing system which can be used to organize
 | Scope                      | Secure Ticketing System                                                                                                                 |
 | Level                      | User Goal                                                                                                                               |
 | Primary Actor              | User                                                                                                                                    |
-| Stakeholders and Interests | User: Wants to purchase ticket(s) <br> Payment Processor: Wants Money                                                     |
+| Stakeholders and Interests | User: Wants to purchase ticket(s) <br> College of Charleston: Wants to sell tickets                                                     |
 | Preconditions              | User has logged in, and the requested number of tickets is available                                                      |
-| Success Guarantee          | The requested number of tickets is purchased (specific seat, if we get there). Inventory is updated. Payment is processed. |                     
+| Success Guarantee          | The requested number of tickets is purchased (specific seat, if we get there). Inventory is updated. Payment is processed. |
+| Main Success Scenario      | User purchases a ticket and the ticket (specific seat, if we get there) is removed from inventory (or marked as unavailable).                |
