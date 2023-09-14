@@ -1,7 +1,9 @@
+The College of Charleston is requesting an application built to sell event tickets. This system will allow a user to search for events and purchase tickets.
+
 # Technical Requirements
 
-1. Must be built using the Java object oriented language.  
-2. Must include unit tests for each applicable methods. 
+1. Must be built using the Java object-oriented language.  
+2. Must include unit tests for each applicable method. 
 
 # Requirements
 
