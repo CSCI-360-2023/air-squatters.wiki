@@ -28,9 +28,12 @@ The College of Charleston wants a ticketing system which can be used to organize
 | Success Guarantee          | User must have entered valid parameters                           |
 | Main Success Scenario      | User enters parameters and matching events are displayed          |
 
+***
+
 # Glossary
 
 ***
+
 | Term                       | Definition                                              | Format                   | Validation Rules    | Aliases       |                                                                                        |
 | -------------------------- | ---------------------------                             | ------------------------ | ------------------- | ------------- |
 | Ticket                     | An item that allows access to an event                  |                          |                     |               |
