@@ -31,5 +31,6 @@ The College of Charleston wants a ticketing system which can be used to organize
 # Glossary
 
 ***
-1. Ticket - A pass for a specific event
-2. QR Code - A code that identifies a product
+| Term                       | Definition                                              | Format                   | Validation Rules    | Aliases       |                                                                                        |
+| -------------------------- | ---------------------------                             | ------------------------ | ------------------- | ------------- |
+| Ticket                     | An item that allows access to an event                  |                          |                     |               |
