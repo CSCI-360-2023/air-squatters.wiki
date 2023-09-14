@@ -34,6 +34,6 @@ The College of Charleston wants a ticketing system which can be used to organize
 
 ***
 
-| Term                       | Definition               | Format        | Validation Rules    | Aliases       |                                                                                        |
+| Term                       | Definition               | Format        | Validation Rules    | Aliases       |                                                                                                                     
 | -------------------------- | -------------            | ------------- | --------------      | ------------- |
 | Ticket                     | An item that allows access to an event   |                          |                     |               |
