@@ -27,3 +27,9 @@ The College of Charleston wants a ticketing system which can be used to organize
 | Preconditions              | User has logged in, and has entered valid parameter in the search |
 | Success Guarantee          | User must have entered valid parameters                           |
 | Main Success Scenario      | User enters parameters and matching events are displayed          |
+
+# Glossary
+
+***
+1. Ticket - A pass for a specific event
+2. QR Code - A code that identifies a product
