@@ -1,4 +1,7 @@
-The College of Charleston is requesting an application built to sell event tickets. This system will allow a user to search for events and purchase tickets.
+<ins>Purpose:</ins> The College of Charleston is requesting an application built to sell event tickets. This system will allow a user to search for events and purchase tickets.
+
+<ins>Overview:</ins>
+Implement Java app secure ticketing system for CofC events that interacts with a DB. 
 
 # Technical Requirements
 
