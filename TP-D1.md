@@ -28,6 +28,32 @@ The College of Charleston wants a ticketing system which can be used to organize
 | Success Guarantee          | User must have entered valid parameters                           |
 | Main Success Scenario      | User enters parameters and matching events are displayed          |
 
+| Use Case Section           | Comment                                                                                                                                 |
+| -------------------------- | ---------------------------                                       |
+| Use Case Name              | Search for events                                                 |
+| Scope                      | Secure Ticketing System                                           |
+| Level                      | User goal                                                         |
+| Primary Actor              | User                                                              |
+| Stakeholders and Interests | User - Wants to access application |
+| Preconditions              | User has an account |
+| Success Guarantee          | User has an account and enters information correctly                           |
+| Main Success Scenario      | User logs in and has access to their account          |
+
+| Use Case Section           | Comment                                                                                                                                 |
+| -------------------------- | ---------------------------                                       |
+| Use Case Name              | Process payment                                                 |
+| Scope                      | Secure Ticketing System                                           |
+| Level                      | User goal                                                         |
+| Primary Actor              | User                                                              |
+| Stakeholders and Interests | User - wants information entered securely and efficiently
+Bank - wants to verify that the request for payment is valid
+Event planner - wants to ensure the payment is processed before ticket is transferred
+ |
+| Preconditions              | User has attempted to purchase a ticket, user has entered payment information |
+| Success Guarantee          | User has entered valid payment information               |
+| Main Success Scenario      | Successful payment, money is transferred between accounts           |
+
+
 ***
 
 # Glossary
