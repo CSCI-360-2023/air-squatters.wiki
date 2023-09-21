@@ -93,6 +93,18 @@ The College of Charleston wants a ticketing system which can be used to organize
 | Main Success Scenario      | A ticket with information of the ticket holder and event is generated and attached to the payment receipt              |
 
 
+| Use Case Section           | Comment                        |                                                                                                       
+| -------------------------- | ---------------------------    |                                                                                                         
+| Use Case Name              | Send receipt                   |                                                                                                                         
+| Scope                      | Secure Ticketing System        |                                                                                                             
+| Level                      | Subfunction                    |                                                                                                                            
+| Primary Actor              | System                         |                                                                                                                                  
+| Stakeholders and Interests | User - wants to receive confirmation of their payment and their ticket; System- wants to record the payment on their ledger and assure the user of payment completion                         |
+| Preconditions              | The payment was successful. A ticket was generated |
+| Success Guarantee          | There is a valid email attached to the account |                
+| Main Success Scenario      | A receipt with the ticket and payment information is sent to the user and is also recorded on the system ledger.              |
+
+
 
 ***
 
