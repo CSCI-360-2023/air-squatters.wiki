@@ -78,6 +78,25 @@ The College of Charleston wants a ticketing system which can be used to organize
 | Success Guarantee          | The information entered is uniquely identifiable (CofC ID). |
 | Main Success Scenario      | Account is created and saved                |
 
+
+
+
+| Use Case Section           | Comment                                                                                                                                 |
+| -------------------------- | ---------------------------                                                                                                             |
+| Use Case Name              | Create ticket                                                                                                                         |
+| Scope                      | Secure Ticketing System                                                                                                                 |
+| Level                      | User Goal                                                                                                                               |
+| Primary Actor              | User                                                                                                                                    |
+| Stakeholders and Interests | User - Wants a unique ticket to the event with their specific information; Event Organizer - Wants something unique that verifies valid tickets
+|
+| Preconditions              | A payment has been verified and completed. The payment is for a specific ticket
+|
+| Success Guarantee          | User has purchased a ticket, payment is successful (processed) 
+|
+| Main Success Scenario      | A ticket with information of the ticket holder and event is generated and attached to the payment receipt                |
+
+
+
 ***
 
 # Glossary
