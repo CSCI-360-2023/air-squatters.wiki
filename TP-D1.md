@@ -65,6 +65,19 @@ The College of Charleston wants a ticketing system which can be used to organize
 
 
 
+
+
+| Use Case Section           | Comment                                                                                                                                 |
+| -------------------------- | ---------------------------                                                                                                             |
+| Use Case Name              | Create account                                                                                                                         |
+| Scope                      | Secure Ticketing System                                                                                                                 |
+| Level                      | User Goal                                                                                                                               |
+| Primary Actor              | User                                                                                                                                    |
+| Stakeholders and Interests | User - Wants to create an account to store information; System - store personal info securely and organize users with unique identifiers |
+| Preconditions              | User does not have an account; User has a CofC ID      |
+| Success Guarantee          | The information entered is uniquely identifiable (CofC ID). |
+| Main Success Scenario      | Account is created and saved                |
+
 ***
 
 # Glossary
