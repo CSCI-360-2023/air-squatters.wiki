@@ -9,3 +9,4 @@
 <img width="837" alt="Screenshot 2023-09-21 at 5 04 45 PM" src="https://github.com/CSCI-360-2023/air-squatters/assets/143139364/f161b0a7-3f39-4161-a47a-6efc4494dd9b">
 <img width="760" alt="Screenshot 2023-09-21 at 5 04 51 PM" src="https://github.com/CSCI-360-2023/air-squatters/assets/143139364/16c3b695-1233-4668-8d90-11818ce866f8">
 <img width="990" alt="Screenshot 2023-09-21 at 5 04 55 PM" src="https://github.com/CSCI-360-2023/air-squatters/assets/143139364/cd7b2922-91e1-4e83-ab42-4e0730ce05f1">
+
