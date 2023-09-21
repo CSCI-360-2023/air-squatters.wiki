@@ -34,10 +34,10 @@ The College of Charleston wants a ticketing system which can be used to organize
 | Scope                      | Secure Ticketing System                                           |
 | Level                      | User goal                                                         |
 | Primary Actor              | User                                                              |
-| Stakeholders and Interests | User - Wants to access application |
-| Preconditions              | User has an account |
-| Success Guarantee          | User has an account and enters information correctly                           |
-| Main Success Scenario      | User logs in and has access to their account          |
+| Stakeholders and Interests | User - Wants to access application                                |
+| Preconditions              | User has an account                                               |
+| Success Guarantee          | User has an account and enters information correctly              |
+| Main Success Scenario      | User logs in and has access to their account                      |
 
 | Use Case Section           | Comment                                                                                                                                 |
 | -------------------------- | ---------------------------                                       |
@@ -81,19 +81,16 @@ The College of Charleston wants a ticketing system which can be used to organize
 
 
 
-| Use Case Section           | Comment                                                                                                                                 |
-| -------------------------- | ---------------------------                                                                                                             |
-| Use Case Name              | Create ticket                                                                                                                         |
-| Scope                      | Secure Ticketing System                                                                                                                 |
-| Level                      | User Goal                                                                                                                               |
-| Primary Actor              | User                                                                                                                                    |
-| Stakeholders and Interests | User - Wants a unique ticket to the event with their specific information; Event Organizer - Wants something unique that verifies valid tickets
-|
-| Preconditions              | A payment has been verified and completed. The payment is for a specific ticket
-|
-| Success Guarantee          | User has purchased a ticket, payment is successful (processed) 
-|
-| Main Success Scenario      | A ticket with information of the ticket holder and event is generated and attached to the payment receipt                |
+| Use Case Section           | Comment                        |                                                                                                       
+| -------------------------- | ---------------------------    |                                                                                                         
+| Use Case Name              | Create ticket                  |                                                                                                                         
+| Scope                      | Secure Ticketing System        |                                                                                                             
+| Level                      | User Goal                      |                                                                                                                            
+| Primary Actor              | User                           |                                                                                                                                  
+| Stakeholders and Interests | User - Wants a unique ticket to the event with their specific information; Event Organizer - Wants something unique that verifies valid tickets                  |
+| Preconditions              | A payment has been verified and completed. The payment is for a specific ticket |
+| Success Guarantee          | User has purchased a ticket, payment is successful (processed)                 |
+| Main Success Scenario      | A ticket with information of the ticket holder and event is generated and attached to the payment receipt              |
 
 
 
