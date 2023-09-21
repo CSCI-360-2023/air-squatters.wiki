@@ -45,12 +45,24 @@ The College of Charleston wants a ticketing system which can be used to organize
 | Scope                      | Secure Ticketing System                                           |
 | Level                      | User goal                                                         |
 | Primary Actor              | User                                                              |
-| Stakeholders and Interests | User - wants information entered securely and efficiently
-                               Bank - wants to verify that the request for payment is valid
-                               Event planner - wants to ensure the payment is processed before ticket is transferred  |                                                
+| Stakeholders and Interests | User - wants information entered securely and efficiently; Bank - wants to verify that the request for payment is valid; Event planner - wants to ensure the payment is processed before ticket is transferred  |                                                
 | Preconditions              | User has attempted to purchase a ticket, user has entered payment information |
 | Success Guarantee          | User has entered valid payment information               |
 | Main Success Scenario      | Successful payment, money is transferred between accounts           |
+
+
+
+| Use Case Section           | Comment                                                                                                                                 |
+| -------------------------- | ---------------------------                                                                                                           |
+| Use Case Name              | Select seat                                                                                                                         |
+| Scope                      | Secure Ticketing System                                                                                                                 |
+| Level                      | User Goal                                                                                                                               |
+| Primary Actor              | User                                                                                                                                    |
+| Stakeholders and Interests | User - Wants to choose a specific seat; Event organizer - Wants to ensure attendees have assigned seats and each seat is sold only once |
+| Preconditions              | An event is selected and a purchase is in progress                              |
+| Success Guarantee          | The seat in question is still available at the time of finishing seat selection |
+| Main Success Scenario      | A seat is attached to the ticket and the user is sent to the payment screen     |
+
 
 
 ***
