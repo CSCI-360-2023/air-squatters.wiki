@@ -30,7 +30,7 @@ The College of Charleston wants a ticketing system which can be used to organize
 
 | Use Case Section           | Comment                                                                                                                                 |
 | -------------------------- | ---------------------------                                       |
-| Use Case Name              | Search for events                                                 |
+| Use Case Name              | Log in                                                            |
 | Scope                      | Secure Ticketing System                                           |
 | Level                      | User goal                                                         |
 | Primary Actor              | User                                                              |
