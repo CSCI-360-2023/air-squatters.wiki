@@ -5,3 +5,4 @@
 ![Send Receipt UML Class](https://github.com/CSCI-360-2023/air-squatters/assets/35159057/d75c9775-4d5c-464e-8820-40f6109236f3)
 ![Create Account UML Class](https://github.com/CSCI-360-2023/air-squatters/assets/35159057/ada4f553-4f9e-49c7-a368-27f81b1f18e7)
 ![Create Ticket UML Class](https://github.com/CSCI-360-2023/air-squatters/assets/35159057/67206464-a7e6-4b3a-962e-d3ee46cee64b)
+![Purchase Ticket UML Class](https://github.com/CSCI-360-2023/air-squatters/assets/35159057/52df5407-6923-496b-8dea-465f91c2666b)
