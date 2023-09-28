@@ -1,0 +1,7 @@
+![Log In UML Class](https://github.com/CSCI-360-2023/air-squatters/assets/35159057/36929eee-7eb1-457f-a5fa-638a17d82d75)
+![Proess Payment UML Class](https://github.com/CSCI-360-2023/air-squatters/assets/35159057/af37d535-7b42-4441-a876-1dea381ff2c6)
+![Search for Events UML Class](https://github.com/CSCI-360-2023/air-squatters/assets/35159057/96c8e879-43bc-489f-94ab-2b7af53782c3)
+![Select Seat UML Class](https://github.com/CSCI-360-2023/air-squatters/assets/35159057/23e9418d-5c73-431f-908c-77a082c52b77)
+![Send Receipt UML Class](https://github.com/CSCI-360-2023/air-squatters/assets/35159057/d75c9775-4d5c-464e-8820-40f6109236f3)
+![Create Account UML Class](https://github.com/CSCI-360-2023/air-squatters/assets/35159057/ada4f553-4f9e-49c7-a368-27f81b1f18e7)
+![Create Ticket UML Class](https://github.com/CSCI-360-2023/air-squatters/assets/35159057/67206464-a7e6-4b3a-962e-d3ee46cee64b)
