@@ -1,6 +1,7 @@
 
-<img width="679" alt="Screenshot 2023-10-19 at 4 50 39 PM" src="https://github.com/CSCI-360-2023/air-squatters/assets/143139364/94e65962-a42c-49a0-99ff-fcaeeb365744">
-<img width="866" alt="Screenshot 2023-10-19 at 4 50 53 PM" src="https://github.com/CSCI-360-2023/air-squatters/assets/143139364/51c966a2-a049-401e-9bb1-3420870bdc9b">
+<img width="627" alt="Screenshot 2023-10-26 at 4 04 51 PM" src="https://github.com/CSCI-360-2023/air-squatters/assets/143139364/426f494e-9c75-4513-baea-483913e1f96a">
+<img width="809" alt="Screenshot 2023-10-26 at 4 04 59 PM" src="https://github.com/CSCI-360-2023/air-squatters/assets/143139364/041011fb-d651-4dad-a254-3b8f33bb06c1">
+
 
 ![Untitled-2023-10-17-2057-2](https://github.com/CSCI-360-2023/air-squatters/assets/143139364/0fd80feb-4283-44e3-a004-f384747d4396)
 
